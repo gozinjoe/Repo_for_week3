@@ -1,0 +1,500 @@
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb9 with keysym ff9a (keycode 51).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 05:46:02 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 05:46:02 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 05:46:02 kali gnome-shell[2082]: DING: DBus interface for Nautilus-Sushi (org.gnome.NautilusPreviewer) is now available.
+Jun 11 05:46:02 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.ArchiveManager1'
+Jun 11 05:46:02 kali gnome-shell[2082]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+Jun 11 05:49:06 kali NetworkManager[601]: <info>  [1781174946.4174] dhcp4 (wlan0): state changed new lease, address=10.234.105.35
+Jun 11 05:49:06 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.3' (uid=0 pid=601 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 05:49:06 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 05:49:06 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 05:49:06 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 05:49:16 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 05:55:40 kali gsd-power[2211]: g_variant_new_string: assertion 'string != NULL' failed
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:23 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:24 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:24 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 05:58:25 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-BEACON-LOSS
+Jun 11 06:03:10 kali systemd-logind[594]: The system will suspend now!
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.4186] manager: sleep: sleep requested (sleeping: no  enabled: yes)
+Jun 11 06:03:10 kali rtkit-daemon[778]: Demoting known real-time threads.
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.4188] device (p2p-dev-wlan0): state change: disconnected -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 211503 of process 112613.
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.4195] manager: NetworkManager state is now DISABLED (ASLEEP)
+Jun 11 06:03:10 kali ModemManager[679]: <msg> [sleep-monitor-systemd] system is about to suspend
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.4197] device (wlan0): state change: activated -> deactivating (reason 'sleeping', managed-type: 'full')
+Jun 11 06:03:10 kali ModemManager[679]: <msg> [sleep-monitor-systemd] ready to sleep; dropping inhibitor
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 122101 of process 111445.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 111699 of process 111445.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 2098 of process 2082.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1912 of process 1894.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1894 of process 1894.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1906 of process 1896.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1896 of process 1896.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1898 of process 1886.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Successfully demoted thread 1886 of process 1886.
+Jun 11 06:03:10 kali rtkit-daemon[778]: Demoted 10 threads.
+Jun 11 06:03:10 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.3' (uid=0 pid=601 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 06:03:10 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 06:03:10 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 06:03:10 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 06:03:10 kali kernel: wlan0: deauthenticating from b6:f0:8c:a7:b1:4b by local choice (Reason: 3=DEAUTH_LEAVING)
+Jun 11 06:03:10 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-DISCONNECTED bssid=b6:f0:8c:a7:b1:4b reason=3 locally_generated=1
+Jun 11 06:03:10 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6088] device (wlan0): state change: deactivating -> disconnected (reason 'sleeping', managed-type: 'full')
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6093] dhcp4 (wlan0): canceled DHCP transaction
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6093] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6093] dhcp4 (wlan0): state changed no lease
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6177] device (wlan0): set-hw-addr: set MAC address to 16:17:5A:3C:AD:48 (scanning)
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6594] device (wlan0): supplicant interface state: completed -> disconnected
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6596] device (wlan0): supplicant interface state: disconnected -> interface_disabled
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6597] device (wlan0): supplicant interface state: interface_disabled -> disconnected
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.6600] device (wlan0): state change: disconnected -> unmanaged (reason 'unmanaged-nm-disabled', managed-type: 'full')
+Jun 11 06:03:10 kali NetworkManager[601]: <info>  [1781175790.7923] device (wlan0): set-hw-addr: reset MAC address to AC:12:03:7D:F5:F0 (unmanage)
+Jun 11 06:03:10 kali wpa_supplicant[3805]: p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 06:03:10 kali wpa_supplicant[3805]: p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 06:03:10 kali wpa_supplicant[3805]: nl80211: deinit ifname=p2p-dev-wlan0 disabled_11b_rates=0
+Jun 11 06:03:10 kali systemd[1]: Reached target sleep.target - Sleep.
+Jun 11 06:03:10 kali systemd[1]: Starting systemd-suspend.service - System Suspend...
+Jun 11 06:03:10 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 06:03:10 kali systemd[1]: session-2.scope: Unit now frozen-by-parent.
+Jun 11 06:03:10 kali systemd[1]: user@1000.service: Unit now frozen-by-parent.
+Jun 11 06:03:10 kali systemd[1]: user-1000.slice: Unit now frozen-by-parent.
+Jun 11 06:03:10 kali systemd[1]: user.slice: Unit now frozen.
+Jun 11 06:03:10 kali systemd-sleep[429111]: Successfully froze unit 'user.slice'.
+Jun 11 06:03:10 kali systemd-sleep[429111]: Performing sleep operation 'suspend'...
+Jun 11 06:03:10 kali kernel: PM: suspend entry (s2idle)
+Jun 11 06:03:10 kali kernel: Filesystems sync: 0.007 seconds
+Jun 11 06:03:10 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-DSCP-POLICY clear_all
+Jun 11 06:22:56 kali kernel: Freezing user space processes
+Jun 11 06:03:10 kali wpa_supplicant[3805]: nl80211: deinit ifname=wlan0 disabled_11b_rates=0
+Jun 11 06:22:56 kali kernel: Freezing user space processes completed (elapsed 0.001 seconds)
+Jun 11 06:22:56 kali kernel: OOM killer disabled.
+Jun 11 06:22:56 kali kernel: Freezing remaining freezable tasks
+Jun 11 06:22:56 kali kernel: Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+Jun 11 06:22:56 kali kernel: printk: Suspending console(s) (use no_console_suspend to debug)
+Jun 11 06:22:56 kali kernel: intel_pch_thermal 0000:00:12.0: CPU-PCH is cool [38C]
+Jun 11 06:22:56 kali kernel: ACPI: EC: interrupt blocked
+Jun 11 06:22:56 kali kernel: ACPI: EC: interrupt unblocked
+Jun 11 06:22:56 kali kernel: nvme nvme0: 8/0/0 default/read/poll queues
+Jun 11 06:22:56 kali kernel: OOM killer enabled.
+Jun 11 06:22:56 kali kernel: Restarting tasks: Starting
+Jun 11 06:22:56 kali kernel: Restarting tasks: Done
+Jun 11 06:22:56 kali kernel: efivarfs: resyncing variable state
+Jun 11 06:22:56 kali systemd[1]: Starting fwupd-refresh.service - Refresh fwupd metadata and update motd...
+Jun 11 06:22:56 kali kernel: efivarfs: finished resyncing variable state
+Jun 11 06:22:56 kali kernel: random: crng reseeded on system resumption
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.794 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-12f80028-b4b7-4b2d-aca8-46e0ff65814c: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali kernel: mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.801 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-12f80028-b4b7-4b2d-aca8-46e0ff65814c: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali systemd-sleep[429111]: System returned from sleep operation 'suspend'.
+Jun 11 06:22:56 kali kernel: PM: suspend exit
+Jun 11 06:22:56 kali gnome-shell[2082]: libinput error: client bug: timer event5 tap: scheduled expiry is in the past (-166ms), your system is too slow
+Jun 11 06:22:56 kali gnome-shell[2082]: libinput error: client bug: timer event5 hold: scheduled expiry is in the past (-306ms), your system is too slow
+Jun 11 06:22:56 kali gnome-shell[2082]: libinput error: event5  - DELL09BD:00 0488:120A Touchpad: kernel bug: Touch jump detected and discarded.
+Jun 11 06:22:56 kali gnome-shell[2082]: See https://wayland.freedesktop.org/libinput/doc/1.31.0/touchpad-jumping-cursors.html for details
+Jun 11 06:22:56 kali gnome-shell[2082]: libinput error: client bug: timer event5 tap: scheduled expiry is in the past (-103ms), your system is too slow
+Jun 11 06:22:56 kali gnome-shell[2082]: libinput error: client bug: timer event5 hold: scheduled expiry is in the past (-243ms), your system is too slow
+Jun 11 06:22:56 kali systemd[1]: session-2.scope: Unit now thawed.
+Jun 11 06:22:56 kali ModemManager[679]: <msg> [sleep-monitor-systemd] system is resuming
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.811 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-12f80028-b4b7-4b2d-aca8-46e0ff65814c: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali systemd[1]: user@1000.service: Unit now thawed.
+Jun 11 06:22:56 kali systemd[1]: user-1000.slice: Unit now thawed.
+Jun 11 06:22:56 kali systemd[1]: user.slice: Unit now thawed.
+Jun 11 06:22:56 kali systemd-sleep[429111]: Successfully thawed unit 'user.slice'.
+Jun 11 06:22:56 kali systemd[1]: systemd-suspend.service: Deactivated successfully.
+Jun 11 06:22:56 kali systemd[1]: Finished systemd-suspend.service - System Suspend.
+Jun 11 06:22:56 kali systemd[1]: Stopped target sleep.target - Sleep.
+Jun 11 06:22:56 kali systemd[1]: Reached target suspend.target - Suspend.
+Jun 11 06:22:56 kali systemd[1]: Stopped target suspend.target - Suspend.
+Jun 11 06:22:56 kali systemd-logind[594]: Operation 'suspend' finished.
+Jun 11 06:22:56 kali NetworkManager[601]: <info>  [1781176976.8240] manager: sleep: wake requested (sleeping: yes  enabled: yes)
+Jun 11 06:22:56 kali NetworkManager[601]: <info>  [1781176976.8241] device (wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 06:22:56 kali rtkit-daemon[778]: Resuming known real-time threads.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 211503 of process 112613 owned by '1000' RT at priority 10.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 122101 of process 111445 owned by '1000' RT at priority 10.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 111699 of process 111445 owned by '1000' RT at priority 10.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 2098 of process 2082 owned by '1000' high priority at nice level -15.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1912 of process 1894 owned by '1000' RT at priority 20.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1894 of process 1894 owned by '1000' high priority at nice level -11.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1906 of process 1896 owned by '1000' RT at priority 20.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1896 of process 1896 owned by '1000' high priority at nice level -11.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1898 of process 1886 owned by '1000' RT at priority 20.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Successfully made thread 1886 of process 1886 owned by '1000' high priority at nice level -11.
+Jun 11 06:22:56 kali rtkit-daemon[778]: Resumed scheduling 10 threads.
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.836 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-3c4852d6-d47b-4f46-b05e-b5edc1aa440e: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.847 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-3c4852d6-d47b-4f46-b05e-b5edc1aa440e: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.854 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-3c4852d6-d47b-4f46-b05e-b5edc1aa440e: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali NetworkManager[601]: <info>  [1781176976.8659] device (wlan0): set-hw-addr: set MAC address to AE:07:4B:FD:13:97 (scanning)
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.876 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-f908627d-13bf-4a04-b91f-a64e9245323d: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.888 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-f908627d-13bf-4a04-b91f-a64e9245323d: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.900 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-f908627d-13bf-4a04-b91f-a64e9245323d: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.915 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-cea154ea-8ff5-4f94-9290-0bb7355a34db: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.923 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-cea154ea-8ff5-4f94-9290-0bb7355a34db: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.930 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-cea154ea-8ff5-4f94-9290-0bb7355a34db: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.944 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-5565a099-7fe2-45c1-a22b-d7e9dfea9a2e: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.950 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-5565a099-7fe2-45c1-a22b-d7e9dfea9a2e: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.956 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-5565a099-7fe2-45c1-a22b-d7e9dfea9a2e: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.970 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dba4d603-d7ed-4931-8823-17ad585705d5: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.977 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dba4d603-d7ed-4931-8823-17ad585705d5: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.984 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dba4d603-d7ed-4931-8823-17ad585705d5: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:56 kali fwupd[11654]: 11:22:56.997 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-082ee5a7-7c25-470a-9643-0c06f0466ea1: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.004 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-082ee5a7-7c25-470a-9643-0c06f0466ea1: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.010 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-082ee5a7-7c25-470a-9643-0c06f0466ea1: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Jun 11 06:22:57 kali systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.026 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-6861ec7b-d07a-4673-856c-7f22b4d55769: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.033 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-6861ec7b-d07a-4673-856c-7f22b4d55769: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.040 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-6861ec7b-d07a-4673-856c-7f22b4d55769: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0403] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 06:22:57 kali NetworkManager[601]: <warn>  [1781176977.0403] device (p2p-dev-wlan0): error setting IPv4 forwarding to '0': Resource temporarily unavailable
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0405] manager: NetworkManager state is now DISCONNECTED
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.054 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-55213584-9a29-4916-badf-0fb7ed682aeb: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.061 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-55213584-9a29-4916-badf-0fb7ed682aeb: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0680] device (wlan0): supplicant interface state: internal-starting -> disconnected
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0681] device (p2p-dev-wlan0): state change: unavailable -> unmanaged (reason 'unmanaged-link-not-init', managed-type: 'removed')
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0684] Wi-Fi P2P device controlled by interface wlan0 created
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.068 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-55213584-9a29-4916-badf-0fb7ed682aeb: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0685] manager: (p2p-dev-wlan0): new 802.11 Wi-Fi P2P device (/org/freedesktop/NetworkManager/Devices/19)
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0686] device (p2p-dev-wlan0): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Jun 11 06:22:57 kali NetworkManager[601]: <warn>  [1781176977.0687] device (p2p-dev-wlan0): error setting IPv4 forwarding to '0': Resource temporarily unavailable
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0689] device (wlan0): state change: unavailable -> disconnected (reason 'supplicant-available', managed-type: 'full')
+Jun 11 06:22:57 kali NetworkManager[601]: <info>  [1781176977.0692] device (p2p-dev-wlan0): state change: unavailable -> disconnected (reason 'none', managed-type: 'full')
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.082 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.089 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.095 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.108 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.114 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.121 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.134 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dd17041c-09ea-4b17-a271-5b989867ec65: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.142 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dd17041c-09ea-4b17-a271-5b989867ec65: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.148 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-dd17041c-09ea-4b17-a271-5b989867ec65: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.161 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-bb875e12-cb58-4d14-ae93-8566183c66c7: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.167 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-bb875e12-cb58-4d14-ae93-8566183c66c7: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.174 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-bb875e12-cb58-4d14-ae93-8566183c66c7: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.187 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-309dcde8-ccb1-4062-8f78-600115a34327: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.193 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-309dcde8-ccb1-4062-8f78-600115a34327: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.199 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-309dcde8-ccb1-4062-8f78-600115a34327: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.212 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-05b79a6f-4628-4d7f-899d-a91514cb32ab: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.218 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-05b79a6f-4628-4d7f-899d-a91514cb32ab: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.225 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-05b79a6f-4628-4d7f-899d-a91514cb32ab: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.238 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8e6a6715-9abc-4043-88ef-9e39c6f63e0f: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.244 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8e6a6715-9abc-4043-88ef-9e39c6f63e0f: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.251 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8e6a6715-9abc-4043-88ef-9e39c6f63e0f: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.263 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8c2f4425-77d6-4755-aca3-891fdbc66a58: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.270 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8c2f4425-77d6-4755-aca3-891fdbc66a58: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.276 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-8c2f4425-77d6-4755-aca3-891fdbc66a58: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.289 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-42b3ce2f-bd9f-485a-96ae-26406230b1ff: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.295 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-42b3ce2f-bd9f-485a-96ae-26406230b1ff: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.302 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-42b3ce2f-bd9f-485a-96ae-26406230b1ff: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.316 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-4fcc395c-a9e5-4647-bc68-47bad7cc6bd3: failed to setup: failed to connect to MCHI: 00cbe07e8537eec788c9f80b2d9f40e4bf5e16d2 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.323 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-4fcc395c-a9e5-4647-bc68-47bad7cc6bd3: failed to setup: failed to connect to MKHI: 1d10887a051b3991a3314f760163248231628504 [BootGuard Configuration] has not been opened
+Jun 11 06:22:57 kali fwupd[11654]: 11:22:57.332 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:16.0/0000:00:16.0-4fcc395c-a9e5-4647-bc68-47bad7cc6bd3: failed to setup: failed to connect: 8d5470e73fd9a31eaa460b2b6aea95483fe3f14c [AMT] has not been opened
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-REGDOM-CHANGE init=DRIVER type=COUNTRY alpha2=NG
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4386] policy: auto-activating connection 'Galaxy A34 5G E9B1' (f6b845c3-20fa-41fb-b4cb-54e6f98d2d0f)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4390] device (wlan0): Activation: starting connection 'Galaxy A34 5G E9B1' (f6b845c3-20fa-41fb-b4cb-54e6f98d2d0f)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4390] device (wlan0): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4392] manager: NetworkManager state is now CONNECTING
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4572] device (wlan0): set-hw-addr: reset MAC address to AC:12:03:7D:F5:F0 (preserve)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4609] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4611] device (wlan0): Activation: (wifi) access point 'Galaxy A34 5G E9B1' has security, but secrets are required.
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4611] device (wlan0): state change: config -> need-auth (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4618] device (wlan0): state change: need-auth -> prepare (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4620] device (wlan0): state change: prepare -> config (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] device (wlan0): Activation: (wifi) connection 'Galaxy A34 5G E9B1' has security, and secrets exist.  No new secrets needed.
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] Config: added 'ssid' value 'Galaxy A34 5G E9B1'
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] Config: added 'scan_ssid' value '1'
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] Config: added 'bgscan' value 'simple:30:-70:86400'
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] Config: added 'key_mgmt' value 'WPA-PSK WPA-PSK-SHA256 FT-PSK SAE FT-SAE'
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4622] Config: added 'psk' value '<hidden>'
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4640] device (wlan0): supplicant interface state: disconnected -> inactive
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4640] device (p2p-dev-wlan0): supplicant management interface state: disconnected -> inactive
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: SME: Trying to authenticate with b6:f0:8c:a7:b1:4b (SSID='Galaxy A34 5G E9B1' freq=2412 MHz)
+Jun 11 06:23:00 kali kernel: wlan0: authenticate with b6:f0:8c:a7:b1:4b (local address=ac:12:03:7d:f5:f0)
+Jun 11 06:23:00 kali kernel: wlan0: send auth to b6:f0:8c:a7:b1:4b (try 1/3)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4758] device (wlan0): supplicant interface state: inactive -> authenticating
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.4758] device (p2p-dev-wlan0): supplicant management interface state: inactive -> authenticating
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: Trying to associate with b6:f0:8c:a7:b1:4b (SSID='Galaxy A34 5G E9B1' freq=2412 MHz)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5140] device (wlan0): supplicant interface state: authenticating -> associating
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5140] device (p2p-dev-wlan0): supplicant management interface state: authenticating -> associating
+Jun 11 06:23:00 kali kernel: wlan0: authenticated
+Jun 11 06:23:00 kali kernel: wlan0: associate with b6:f0:8c:a7:b1:4b (try 1/3)
+Jun 11 06:23:00 kali kernel: wlan0: RX AssocResp from b6:f0:8c:a7:b1:4b (capab=0x411 status=0 aid=1)
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: Associated with b6:f0:8c:a7:b1:4b
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0
+Jun 11 06:23:00 kali kernel: wlan0: associated
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5624] device (wlan0): supplicant interface state: associating -> associated
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5624] device (p2p-dev-wlan0): supplicant management interface state: associating -> associated
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5762] device (wlan0): supplicant interface state: associated -> 4way_handshake
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.5763] device (p2p-dev-wlan0): supplicant management interface state: associated -> 4way_handshake
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: WPA: Key negotiation completed with b6:f0:8c:a7:b1:4b [PTK=CCMP GTK=CCMP]
+Jun 11 06:23:00 kali wpa_supplicant[3805]: wlan0: CTRL-EVENT-CONNECTED - Connection to b6:f0:8c:a7:b1:4b completed [id=0 id_str=]
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.6788] device (wlan0): supplicant interface state: 4way_handshake -> completed
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.6789] device (wlan0): Activation: (wifi) Stage 2 of 5 (Device Configure) successful. Connected to wireless network "Galaxy A34 5G E9B1"
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.6789] device (p2p-dev-wlan0): supplicant management interface state: 4way_handshake -> completed
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.6793] device (wlan0): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.6804] dhcp4 (wlan0): activation: beginning transaction (timeout in 45 seconds)
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.7119] dhcp4 (wlan0): state changed new lease, address=10.234.105.35, acd pending
+Jun 11 06:23:00 kali ModemManager[679]: <msg> [base-manager] couldn't check support for device '/sys/devices/pci0000:00/0000:00:14.3': not supported by any plugin
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.8876] dhcp4 (wlan0): state changed new lease, address=10.234.105.35
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.8913] policy: set 'Galaxy A34 5G E9B1' (wlan0) as default for IPv4 routing and DNS
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9021] device (wlan0): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9040] device (wlan0): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9041] device (wlan0): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9043] manager: NetworkManager state is now CONNECTED_SITE
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9052] device (wlan0): Activation: successful, device activated.
+Jun 11 06:23:00 kali NetworkManager[601]: <info>  [1781176980.9056] manager: NetworkManager state is now CONNECTED_GLOBAL
+Jun 11 06:23:01 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 06:23:07 kali gdm-password][429189]: gkr-pam: unlocked login keyring
+Jun 11 06:23:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 06:23:07 kali gnome-shell[2082]: loading user theme: /usr/share/themes/Kali-Dark/gnome-shell/gnome-shell.css
+Jun 11 06:23:07 kali org.gnome.Nautilus[429229]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 06:23:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+Jun 11 06:23:07 kali gnome-shell[2082]: Launching DING process
+Jun 11 06:23:07 kali NetworkManager[601]: <info>  [1781176987.7558] agent-manager: agent[2fcf1257d86d376d,:1.68/org.gnome.Shell.NetworkAgent/1000]: agent registered
+Jun 11 06:23:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.373' (uid=1000 pid=429247 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 06:23:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.ArchiveManager1' requested by ':1.373' (uid=1000 pid=429247 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: Detected async api for thumbnails
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: ** Message: 06:23:08.140: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: GNOME nautilus 49.3
+Jun 11 06:23:08 kali gnome-shell[2082]: Received notification for window. 0 notifications remaining.
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb3 with keysym ff9b (keycode 59).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb9 with keysym ff9a (keycode 51).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 06:23:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 06:23:08 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: DBus interface for Nautilus-Sushi (org.gnome.NautilusPreviewer) is now available.
+Jun 11 06:23:08 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.ArchiveManager1'
+Jun 11 06:23:08 kali gnome-shell[2082]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+Jun 11 06:25:01 kali CRON[430270]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 06:25:01 kali CRON[430272]: (root) CMD (test -x /usr/sbin/anacron || { cd / && run-parts --report /etc/cron.daily; })
+Jun 11 06:25:01 kali CRON[430270]: pam_unix(cron:session): session closed for user root
+Jun 11 06:29:08 kali gnome-shell[2082]: libinput error: event5  - DELL09BD:00 0488:120A Touchpad: kernel bug: Touch jump detected and discarded.
+Jun 11 06:29:08 kali gnome-shell[2082]: See https://wayland.freedesktop.org/libinput/doc/1.31.0/touchpad-jumping-cursors.html for details
+Jun 11 06:31:03 kali gnome-shell[2082]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Jun 11 06:31:12 kali gdm-password][431878]: gkr-pam: unlocked login keyring
+Jun 11 06:31:12 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 06:31:12 kali gnome-shell[2082]: loading user theme: /usr/share/themes/Kali-Dark/gnome-shell/gnome-shell.css
+Jun 11 06:31:12 kali org.gnome.Nautilus[431892]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 06:31:12 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+Jun 11 06:31:12 kali gnome-shell[2082]: Launching DING process
+Jun 11 06:31:12 kali NetworkManager[601]: <info>  [1781177472.8124] agent-manager: agent[2fcf1257d86d376d,:1.68/org.gnome.Shell.NetworkAgent/1000]: agent registered
+Jun 11 06:31:13 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.380' (uid=1000 pid=431911 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 06:31:13 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.ArchiveManager1' requested by ':1.380' (uid=1000 pid=431911 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: Detected async api for thumbnails
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: ** Message: 06:31:13.225: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: GNOME nautilus 49.3
+Jun 11 06:31:13 kali gnome-shell[2082]: Received notification for window. 0 notifications remaining.
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb3 with keysym ff9b (keycode 59).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb9 with keysym ff9a (keycode 51).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 06:31:13 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 06:31:13 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 06:31:13 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.ArchiveManager1'
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+Jun 11 06:31:13 kali gnome-shell[2082]: DING: DBus interface for Nautilus-Sushi (org.gnome.NautilusPreviewer) is now available.
+Jun 11 06:52:59 kali NetworkManager[601]: <info>  [1781178779.7288] dhcp4 (wlan0): state changed new lease, address=10.234.105.35
+Jun 11 06:52:59 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.3' (uid=0 pid=601 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 06:52:59 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 06:52:59 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 06:52:59 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 06:53:09 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 06:57:10 kali systemd-timesyncd[376]: Contacted time server 103.97.91.26:123 (0.debian.pool.ntp.org).
+Jun 11 06:57:10 kali systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+Jun 11 06:57:11 kali systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
+Jun 11 06:57:11 kali systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
+Jun 11 06:59:07 kali gsd-power[2211]: g_variant_new_string: assertion 'string != NULL' failed
+Jun 11 07:01:43 kali gnome-shell[2082]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Jun 11 07:01:50 kali gdm-password][439764]: gkr-pam: unlocked login keyring
+Jun 11 07:01:50 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 07:01:50 kali gnome-shell[2082]: loading user theme: /usr/share/themes/Kali-Dark/gnome-shell/gnome-shell.css
+Jun 11 07:01:50 kali org.gnome.Nautilus[439779]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 07:01:50 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+Jun 11 07:01:50 kali gnome-shell[2082]: Launching DING process
+Jun 11 07:01:50 kali NetworkManager[601]: <info>  [1781179310.8444] agent-manager: agent[a5d1e33848e70bf3,:1.68/org.gnome.Shell.NetworkAgent/1000]: agent registered
+Jun 11 07:01:51 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.387' (uid=1000 pid=439798 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 07:01:51 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.ArchiveManager1' requested by ':1.387' (uid=1000 pid=439798 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: Detected async api for thumbnails
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: ** Message: 07:01:51.219: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: GNOME nautilus 49.3
+Jun 11 07:01:51 kali gnome-shell[2082]: Received notification for window. 0 notifications remaining.
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb3 with keysym ff9b (keycode 59).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb9 with keysym ff9a (keycode 51).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 07:01:51 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 07:01:51 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: DBus interface for Nautilus-Sushi (org.gnome.NautilusPreviewer) is now available.
+Jun 11 07:01:51 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.ArchiveManager1'
+Jun 11 07:01:51 kali gnome-shell[2082]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+Jun 11 07:09:20 kali gsd-power[2211]: g_variant_new_string: assertion 'string != NULL' failed
+Jun 11 07:16:15 kali gnome-shell[2082]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Jun 11 07:17:01 kali CRON[442233]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 07:17:01 kali CRON[442235]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Jun 11 07:17:01 kali CRON[442233]: pam_unix(cron:session): session closed for user root
+Jun 11 07:22:59 kali NetworkManager[601]: <info>  [1781180579.5643] dhcp4 (wlan0): state changed new lease, address=10.234.105.35
+Jun 11 07:22:59 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.3' (uid=0 pid=601 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 07:22:59 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 07:22:59 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 07:22:59 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 07:23:09 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 07:23:53 kali gsd-power[2211]: g_variant_new_string: assertion 'string != NULL' failed
+Jun 11 07:27:28 kali gnome-shell[2082]: libinput error: event5  - DELL09BD:00 0488:120A Touchpad: kernel bug: Touch jump detected and discarded.
+Jun 11 07:27:28 kali gnome-shell[2082]: See https://wayland.freedesktop.org/libinput/doc/1.31.0/touchpad-jumping-cursors.html for details
+Jun 11 07:27:28 kali gnome-shell[2082]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Jun 11 07:29:46 kali gnome-shell[2082]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Jun 11 07:30:06 kali gdm-password][442531]: gkr-pam: unlocked login keyring
+Jun 11 07:30:06 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 07:30:06 kali gnome-shell[2082]: loading user theme: /usr/share/themes/Kali-Dark/gnome-shell/gnome-shell.css
+Jun 11 07:30:06 kali org.gnome.Nautilus[442555]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 07:30:06 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+Jun 11 07:30:07 kali gnome-shell[2082]: Launching DING process
+Jun 11 07:30:07 kali NetworkManager[601]: <info>  [1781181007.2405] agent-manager: agent[ac00ae2f87ca7f60,:1.68/org.gnome.Shell.NetworkAgent/1000]: agent registered
+Jun 11 07:30:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.394' (uid=1000 pid=442575 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 07:30:07 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.ArchiveManager1' requested by ':1.394' (uid=1000 pid=442575 comm="gjs /usr/share/gnome-shell/extensions/ding@rasters" label="unconfined")
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: Detected async api for thumbnails
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: ** Message: 07:30:07.627: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 07:30:07 kali gnome-shell[2082]: DING: GNOME nautilus 49.3
+Jun 11 07:30:07 kali gnome-shell[2082]: Received notification for window. 0 notifications remaining.
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym ff9b with keysym ffb3 (keycode 59).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym ffb9 with keysym ff9a (keycode 51).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 31 with keysym 31 (keycode a).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 33 with keysym 33 (keycode c).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 32 with keysym 32 (keycode b).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 34 with keysym 34 (keycode d).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 35 with keysym 35 (keycode e).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 39 with keysym 39 (keycode 12).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 36 with keysym 36 (keycode f).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 37 with keysym 37 (keycode 10).
+Jun 11 07:30:08 kali gnome-shell[2082]: Overwriting existing binding of keysym 38 with keysym 38 (keycode 11).
+Jun 11 07:30:08 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 07:30:08 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.ArchiveManager1'
+Jun 11 07:30:08 kali gnome-shell[2082]: DING: DBus interface for File-roller (org.gnome.ArchiveManager1) is now available.
+Jun 11 07:30:08 kali gnome-shell[2082]: DING: DBus interface for Nautilus-Sushi (org.gnome.NautilusPreviewer) is now available.
+Jun 11 07:42:20 kali gnome-shell[2082]: libinput error: event5  - DELL09BD:00 0488:120A Touchpad: kernel bug: Touch jump detected and discarded.
+Jun 11 07:42:20 kali gnome-shell[2082]: See https://wayland.freedesktop.org/libinput/doc/1.31.0/touchpad-jumping-cursors.html for details
+Jun 11 07:52:58 kali NetworkManager[601]: <info>  [1781182378.5759] dhcp4 (wlan0): state changed new lease, address=10.234.105.35
+Jun 11 07:52:58 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.3' (uid=0 pid=601 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Jun 11 07:52:58 kali systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Jun 11 07:52:58 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Jun 11 07:52:58 kali systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Jun 11 07:53:08 kali systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Jun 11 07:56:13 kali systemd[1]: Starting fwupd-refresh.service - Refresh fwupd metadata and update motd...
+Jun 11 07:56:13 kali systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Jun 11 07:56:13 kali systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Jun 11 08:05:46 kali gnome-shell[2082]: Error in size change accounting.
+Jun 11 08:06:35 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.TextEditor' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 08:06:35 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.TextEditor'
+Jun 11 08:06:55 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.TextEditor' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 08:06:55 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.TextEditor'
+Jun 11 08:07:04 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.Nautilus' requested by ':1.20' (uid=1000 pid=2082 comm="/usr/bin/gnome-shell" label="unconfined")
+Jun 11 08:07:04 kali org.gnome.Nautilus[458752]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Jun 11 08:07:04 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.Nautilus'
+Jun 11 08:07:04 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Activating service name='org.gnome.NautilusPreviewer' requested by ':1.402' (uid=1000 pid=458752 comm="/usr/bin/nautilus --gapplication-service" label="unconfined")
+Jun 11 08:07:05 kali dbus-daemon[591]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.539' (uid=1000 pid=458752 comm="/usr/bin/nautilus --gapplication-service" label="unconfined")
+Jun 11 08:07:05 kali systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+Jun 11 08:07:05 kali systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+Jun 11 08:07:05 kali dbus-daemon[591]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Jun 11 08:07:05 kali dbus-daemon[1885]: [session uid=1000 pid=1885 pidfd=5] Successfully activated service 'org.gnome.NautilusPreviewer'
+Jun 11 08:07:35 kali systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Jun 11 08:07:47 kali gnome-shell[2082]: Error in size change accounting.
+Jun 11 08:13:30 kali unix_chkpwd[462173]: password check failed for user (gozinjoe)
+Jun 11 08:13:30 kali sudo[462018]: pam_unix(sudo:auth): authentication failure; logname=gozinjoe uid=1000 euid=0 tty=/dev/pts/0 ruser=gozinjoe rhost=  user=gozinjoe
+Jun 11 08:13:41 kali sudo[462018]: gozinjoe : TTY=pts/0 ; PWD=/home/gozinjoe ; USER=root ; COMMAND=/usr/bin/ls -la /var/log
+Jun 11 08:13:41 kali sudo[462018]: pam_unix(sudo:session): session opened for user root(uid=0) by gozinjoe(uid=1000)
+Jun 11 08:13:41 kali sudo[462018]: pam_unix(sudo:session): session closed for user root
+Jun 11 08:15:34 kali systemd[1]: Starting apt-daily.service - Daily apt download activities...
+Jun 11 08:15:35 kali systemd[1]: apt-daily.service: Deactivated successfully.
+Jun 11 08:15:35 kali systemd[1]: Finished apt-daily.service - Daily apt download activities.
+Jun 11 08:17:01 kali CRON[463537]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Jun 11 08:17:01 kali CRON[463539]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Jun 11 08:17:01 kali CRON[463537]: pam_unix(cron:session): session closed for user root
